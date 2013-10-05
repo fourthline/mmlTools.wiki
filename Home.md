@@ -21,4 +21,4 @@
 * Sequencerもわけたほうがいい？（より近い再現をするなら）
 
 ### 試すこと
-* mml full ch play
+* mml full ch play, （5人合奏までOK）確認用MMLがない//
