@@ -36,7 +36,7 @@
 つまりですね、この "楽譜演奏の長さ" と "マビ演奏スキルの長さ" を同じにできればいいのです。
 この差分があったときには、メロディーパートに休符を挿入します。
 
-＜画像＞
+![mml_time1](https://raw.github.com/fourthline/MabiSeq/master/doc/mml_time1.png)
 
 ### "楽譜演奏の長さ　＜ マビ演奏スキルの長さ"
 
@@ -48,4 +48,4 @@
 
 こちらの対処方法としては、メロディの最後にメロディーパートにあるテンポ最大値を指定します。
 
-＜画像＞
+![mml_time2](https://raw.github.com/fourthline/MabiSeq/master/doc/mml_time2.png)
