@@ -58,7 +58,7 @@ MML生成時に再パースしてデータ的に問題がないかチェック�
 ![mml_optimize_part](https://raw.github.com/fourthline/mmlTools/master/doc/mml_optimize_part.png)
 
 
-### MML最適化改善ネタ
+### MML最適化改善ネタ → v1.1.62 で完了
 
 * BpCmNx統合版: `c1<a+b+a+>c1 -> c1n22cn22c1`
 * Lxのときに複数パターン生成版
