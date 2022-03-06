@@ -22,6 +22,8 @@
 * 指定位置の全部の音符長を変更する的な（テンポ変化の代替に使うため）
 * 音量設定のカスタムファイル的な？
 * 全体の音量調整支援
+* "トラック名/スコア名" のコピー。楽譜集の場合は "トラック名(n)/スコア名"
+* MML出力の開始位置の設定（楽器部と歌部で別々に設定できるように）
 
 
 ### 考えること
@@ -63,3 +65,6 @@ MML生成時に再パースしてデータ的に問題がないかチェック�
 * BpCmNx統合版: `c1<a+b+a+>c1 -> c1n22cn22c1`
 * Lxのときに複数パターン生成版
 * LxOx で最小判定時にもBpCmNxを実行する。
+
+![mml_optimize_gen2_1](https://raw.github.com/fourthline/mmlTools/master/doc/mml_optimize_gen2_1.png)
+![mml_optimize_gen2_1](https://raw.github.com/fourthline/mmlTools/master/doc/mml_optimize_gen2_2.png)
