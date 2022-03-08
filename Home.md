@@ -65,3 +65,10 @@ MML生成時に再パースしてデータ的に問題がないかチェック�
 
 ![mml_optimize_gen2_1](https://raw.github.com/fourthline/mmlTools/master/doc/mml_optimize_gen2_1.png)
 ![mml_optimize_gen2_1](https://raw.github.com/fourthline/mmlTools/master/doc/mml_optimize_gen2_2.png)
+
+
+### トラックの開始位置
+* スコア全体での基本開始位置、ピアノロール上も変更 : 0以上
+* トラックごとの個別開始位置（楽器部、歌部）、ピアノロール上も変更 : 0以上
+* トラックごとのアタック補正、指定分MML先頭を短くする、ピアノロール上は変更しないで再生のみ反映 : 0以上
+
