@@ -6,7 +6,7 @@
 * MabiIcco形式
 * まきまびしーく形式
 * 3MLE形式（ファイル＞コンパクト書き出しのみ）
-* MIDI形式
+* MIDI形式 (format0, format1)
 
 ### 出力可能なファイル
 * MabiIcco形式
